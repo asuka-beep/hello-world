@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<!-- このファイルが「HTML文書」であることをブラウザに伝える宣言 -->
+
+<html lang="ja">
+<!-- ページ全体を囲む大元のタグ。lang="ja" は日本語のページであることを示す -->
+
+  <head>
+  <!-- ブラウザに伝える設定情報をまとめる場所（画面には表示されない） -->
+
+    <meta charset="UTF-8">
+    <!-- 文字化けを防ぐために、文字コードを UTF-8 に指定する -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- スマートフォンでも画面サイズに合わせて正しく表示されるようにする設定 -->
+
+    <title>Hello, World!</title>
+    <!-- ブラウザのタブに表示されるページタイトル -->
+
+    <link rel="stylesheet" href="style.css">
+    <!-- link タグで外部の CSS ファイルを読み込む。href に読み込むファイル名を指定する -->
+  </head>
+
+  <body>
+  <!-- 画面に実際に表示される内容をここに書く -->
+
+    <h1 class="fade-in">Hello, World!</h1>
+    <!-- h1 タグで囲んだテキストが大きな見出しとして表示される -->
+    <!-- class="fade-in" を付けることで、CSS のフェードインアニメーションが適用される -->
+    <p>Sleep is the enemy.</p>
+    <!-- p タグは普通の文章（段落）を表示するタグ -->
+    <p class="subtitle">Welcome to my first page.</p>
+
+    <button id="replay-button">押してみろ</button>
+    <!-- id="replay-button" は、JavaScript からこのボタンを見つけるための名札 -->
+
+    <footer>2026.06.10</footer>
+
+    <script src="script.js"></script>
+    <!-- script タグで外部の JavaScript ファイルを読み込む -->
+
+  </body>
+
+</html>

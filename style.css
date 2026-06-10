@@ -1,0 +1,83 @@
+/* ページの見た目を整える CSS */
+
+body {
+  /* body はページ全体の背景や余白などを設定する */
+  margin: 0;                /* ブラウザが自動で付ける余白をゼロにする */
+  height: 100vh;            /* 画面の高さいっぱいに広げる（vh = 画面の高さ） */
+  display: flex;            /* 子要素を柔軟に配置できる「フレックスボックス」モードにする */
+  flex-direction: column;   /* 子要素を縦に並べる */
+  justify-content: center;  /* 横方向の中央揃え */
+  align-items: center;      /* 縦方向の中央揃え */
+  background-color: #f5f0e8; /* 背景色（淡いベージュ） */
+  font-family: "Helvetica Neue", "Arial", sans-serif; /* 可視性の高いゴシック体 */
+}
+
+h1 {
+  /* h1 は最も大きな見出しタグ */
+  font-size: 7.5rem;        /* 文字サイズ（大きめに） */
+  color: #1a3a5c;           /* 文字色（深い青） */
+  letter-spacing: 0.02em;   /* 文字間隔を少し広げて読みやすく */
+  margin: 0 0 0.3em;        /* 下に少し余白 */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+/* class="fade-in" がついている要素にアニメーションを適用する */
+.fade-in {
+  /* cubic-bezier(...) は動きの緩急を細かく指定する書き方。
+     最後にちょっと行き過ぎてから戻る「バネのような」動きになる */
+  animation: fade-in 0.8s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* @keyframes は「アニメーションの動き方」を定義する場所 */
+@keyframes fade-in {
+  from {
+    opacity: 0;            /* 開始時：透明（見えない） */
+    transform: scale(0.5); /* 開始時：50%の小ささ */
+  }
+  to {
+    opacity: 1;          /* 終了時：完全に表示 */
+    transform: scale(1); /* 終了時：本来の大きさ */
+  }
+}
+
+p {
+  /* p は普通の文章タグ */
+  font-size: 1.5rem;        /* h1 より小さめ */
+  color: #2e5d8e;           /* 文字色（少し明るめの青） */
+  letter-spacing: 0.05em;   /* 文字間隔を広めにしてすっきり見せる */
+  margin: 0;
+}
+
+.subtitle {
+  /* class="subtitle" をつけた要素だけに適用されるスタイル */
+  font-size: 1rem;          /* さらに小さめ */
+  color: #aaaaaa;           /* 薄いグレー */
+  margin-top: 0.8em;        /* 上に少し余白 */
+  letter-spacing: 0.08em;
+}
+
+footer {
+  /* footer は画面の一番下に固定する */
+  position: fixed;          /* スクロールしても常に同じ位置に表示 */
+  bottom: 20px;             /* 画面下から 20px の位置 */
+  font-size: 0.8rem;        /* 小さめの文字 */
+  color: #bbbbbb;           /* 薄いグレー */
+  letter-spacing: 0.06em;
+}
+
+button {
+  /* 「もう一度」ボタンの見た目 */
+  margin-top: 1.5em;          /* 上の文章との間隔 */
+  padding: 0.6em 1.6em;       /* ボタン内側の余白（上下・左右） */
+  font-size: 1rem;            /* 文字サイズ */
+  color: #ffffff;             /* 文字色（白） */
+  background-color: #1a3a5c;  /* ボタンの背景色（深い青） */
+  border: none;               /* 枠線をなしにする */
+  border-radius: 999px;       /* 角を完全に丸くしてカプセル型にする */
+  cursor: pointer;            /* マウスを乗せると指マークになる */
+}
+
+button:hover {
+  /* :hover はマウスが乗っているときだけ適用されるスタイル */
+  background-color: #2e5d8e;  /* 少し明るい青に変化 */
+}
